@@ -1,0 +1,1 @@
+torch>=2.0.0 transformers>=4.30.0 datasets>=2.10.0 peft>=0.4.0 pandas>=1.5.0 numpy>=1.23.0 scikit-learn>=1.2.0 pyvi>=0.1.1 underthesea>=6.8.4 emoji>=2.14.0 viet_text_tools>=0.1.6 psutil>=5.9.0

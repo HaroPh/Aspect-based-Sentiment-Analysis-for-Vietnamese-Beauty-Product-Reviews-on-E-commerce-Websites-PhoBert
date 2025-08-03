@@ -1,0 +1,22 @@
+# Tệp dữ liệu lớn
+data/
+*.csv
+*.h5
+*.pkl
+
+# Tệp tạm Jupyter
+.ipynb_checkpoints/
+
+# Môi trường Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# Thư mục mô hình và logs
+absa_results/
+logs/
+best_absa_model/
